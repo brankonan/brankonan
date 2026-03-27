@@ -1,7 +1,13 @@
 ## Hi there 👋
 
 # 💫 About Me:
-⚡ Fun fact🔭 Building a strong GitHub portfolio with full-stack projects (ASP.NET Core + React)  <br>👯 Open to collaboration on backend architecture, testing & scalable APIs  <br>🤝 Learning Docker deployment + GitHub Actions to ship apps to production  <br>🌱 Improving system design, resiliency patterns & performance (e.g., caching/Redis)  <br>💬 💬 Ask me about ASP.NET Core, React, EF Core, REST APIs, Clean Architecture & Identity/RBAC<br>⚡ Certified Full-Stack Developer (FTN Informatika, 800+ hours)
+⚡ Building real full-stack apps with ASP.NET Core + React  
+🔭 Focused on improving my GitHub portfolio with production-like projects  
+👯 Open to collaboration on backend systems, APIs and architecture  
+🤝 Currently learning Docker and deployment workflows (Hetzner, CI/CD basics)  
+🌱 Improving problem solving, debugging and working with real-world codebases  
+💬 Ask me about ASP.NET Core, React, REST APIs, EF Core and full-stack development  
+⚡ Certified Full-Stack Developer (FTN Informatika, 800+ hours)
 
 
 ## 🌐 Socials:
